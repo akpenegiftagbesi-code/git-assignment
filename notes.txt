@@ -1,1 +1,1 @@
-Git is a version control system. It is about working locally and then putting your in the remote repo
+Git helps us track changes in a code
